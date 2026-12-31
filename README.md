@@ -18,7 +18,7 @@
       -*#***+++-+*+*%#*++==+*%@@@@@@@=+#*+:.--:
     :*###*#*++##%**#######%@@@@@@@@@@+=%%#==*#+.            jainil@github
    :#%*###*##%@@%#%%%%#%@@@@@%%%@@@%*=-*%%%%@@#+            ────────────────────────────────
-  =%%#%%#%%@@@@%#%%%%%@@@@@%##**++*%%=-++#%@@@%*:            Role       Full-Stack Web Developer
+  =%%#%%#%%@@@@%#%%%%%@@@@@%##**++*%%=-++#%@@@%*:            Role       Software Engineer
  =%#%%%%%@@@@%%%@@@@@@@@@%#*++=---=#%#*=-=*%%@%%+            Host       Web · Linux-native
 .#%@@@%%@@@@@@@@@@@@@@@%#**+=-....-+**##**#@@@@%#*=          Uptime     since Aug 2024
 =@@@@@@@@@@@@@@@@%%@@%#*++==-.    .-=++*#%@@@@@*-*+          Editor     Zed · Neovim
@@ -29,8 +29,8 @@
 @@@@@@@@@*++=+*#%%%%%%%##=.  -##%#%%%%%#*+==*@@@@@%-         Backend    Node · Express · Mongo · Postgres
 @@@@@@@@@*+++***********+:    :+**+++++=====+@@@@@#          Tools      Git · Docker · Postman · Linux
 #@@@@@@@%++***++++++++++-..    :=====--------#@%%@%.
-.+@%**%@#=+++=======+++-::::::. :=----------:=%**@#          Focus      full-stack apps · dev tools
-  =#*+*##===============++---*+--=-----------=#++#=          Learning   Next.js · Rust · systems
+.+@%**%@#=+++=======+++-::::::. :=----------:=%**@#          Focus      AI agents · full-stack apps · dev tools
+  =#*+*##===============++---*+--=-----------=#++#=          Learning   Rust · systems
    =*+*%%===========+++*#%#+*##+---=========-+#*+=.          Open.To    collaboration · hackathons
    .+*###+=++====++**##%@@%##%@%+++=========-##*=.
     -+**##+++++==+#%%#****+++*##*#%%*====++=+*==:            LinkedIn   in/jainil-desai-ab51b9275
@@ -48,7 +48,7 @@
 <!-- typing tagline -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Next.js+%2B+TypeScript+enthusiast;Learning+Rust+%26+systems+programming;Always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Software+Engineer;AI+agents+%2B+full-stack+apps;Node.js+%2B+TypeScript+%2B+React;Always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
   <br/>
   <img src="https://komarev.com/ghpvc/?username=jainilDesai&label=Profile%20views&color=36BCF7&style=flat" alt="profile views" />
@@ -60,38 +60,24 @@
 <!-- ╚═══════════════════════════════════════════════════════════════╝ -->
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/jainilDesai/Stocksage">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jainilDesai&repo=Stocksage&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&v=3" />
-</a>
-<a href="https://github.com/jainilDesai/leetcode-notion-sync">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jainilDesai&repo=leetcode-notion-sync&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&v=3" />
-</a>
-<a href="https://github.com/jainilDesai/ASL_Alphabet_Detector">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=jainilDesai&repo=ASL_Alphabet_Detector&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&v=3" />
-</a>
-<a href="https://github.com/saurabh-44/angio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=saurabh-44&repo=angio&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&v=3" />
-</a>
-
-</div>
+| Project | What it does |
+|---|---|
+| **[Fleet](https://github.com/jainilDesai/fleet)** <br/> [![npm downloads](https://img.shields.io/npm/dt/%40jainil_desai%2Ffleet?label=npm%20downloads&style=flat&color=36BCF7)](https://www.npmjs.com/package/@jainil_desai/fleet) | Runs a team of Claude Code agents on one codebase, each in its own git worktree. You approve plans and permissions in one place. Built on [JSM HQ](https://github.com/jsmastery-pro/jsm-hq) (MIT). [Website](https://fleet.jainildesai.com) |
+| **[slack-user-mcp](https://github.com/jainilDesai/slack-user-mcp)** | Slack MCP server that acts as you: private channels, group DMs, search and file downloads. |
+| **[Environ](https://github.com/saurabh-44/angio)** | Tree-planting platform for web, iOS and Android, built by two developers. I worked on the mobile app, events, receipts and deployment. |
+| **[leetcode-notion-sync](https://github.com/jainilDesai/leetcode-notion-sync)** | Syncs solved LeetCode problems to GitHub and Notion. |
+| **[ASL Alphabet Detector](https://github.com/jainilDesai/ASL_Alphabet_Detector)** | Detects ASL hand signs from a webcam and turns them into text. |
 
 <!-- ╔═══════════════════════════════════════════════════════════════╗ -->
 <!-- ║  OPEN-SOURCE CONTRIBUTIONS                                     ║ -->
 <!-- ╚═══════════════════════════════════════════════════════════════╝ -->
 ## 🤝 Open-Source Contributions
 
-<div align="center">
-
-<a href="https://github.com/openclaw/openclaw">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=openclaw&repo=openclaw&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&v=3" />
-</a>
-<a href="https://github.com/openfoodfacts/openfoodfacts-server">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=openfoodfacts&repo=openfoodfacts-server&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&v=3" />
-</a>
-
-</div>
+| Repository | Contribution |
+|---|---|
+| **[Shopify/shopify-app-js](https://github.com/Shopify/shopify-app-js)** | [#3582](https://github.com/Shopify/shopify-app-js/pull/3582) (open): fixes a webhook ID leaking from one shop into the next, with a regression test |
+| **[openfoodfacts/openfoodfacts-web](https://github.com/openfoodfacts/openfoodfacts-web)** | [#836](https://github.com/openfoodfacts/openfoodfacts-web/pull/836) (merged): moved links to the project's new domain |
+| **[openclaw/openclaw](https://github.com/openclaw/openclaw)** | Reported a [flaky Windows CI test](https://github.com/openclaw/openclaw/issues/30878) and proposed [provider-aware model configuration](https://github.com/openclaw/openclaw/issues/22631) |
 
 <!-- ╔═══════════════════════════════════════════════════════════════╗ -->
 <!-- ║  TECH STACK — skillicons                                       ║ -->
@@ -109,16 +95,11 @@
 </div>
 
 <!-- ╔═══════════════════════════════════════════════════════════════╗ -->
-<!-- ║  STATS — cards trio                                            ║ -->
+<!-- ║  STATS — streak card                                           ║ -->
 <!-- ╚═══════════════════════════════════════════════════════════════╝ -->
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jainilDesai&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jainilDesai&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&langs_count=8" alt="top langs" />
-
-<br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=jainilDesai&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7" alt="streak" />
 
